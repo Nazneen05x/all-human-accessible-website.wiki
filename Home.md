@@ -1,4 +1,4 @@
-THE ALL-HUMAN-ACCESSIBLE-WEBSITE 🧠
+**THE ALL-HUMAN-ACCESSIBLE-WEBSITE** 🧠
 
 * [Analyseren 🔍](https://github.com/Nazneen05x/all-human-accessible-website/wiki/Analyseren-%F0%9F%94%8D)
 * [Ontwerpen 🎨](https://github.com/Nazneen05x/all-human-accessible-website/wiki/Ontwerpen-%F0%9F%8E%A8)
