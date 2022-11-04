@@ -7,4 +7,5 @@
 * [Integreren 🖊️](https://github.com/Nazneen05x/all-human-accessible-website/wiki/Integreren-%F0%9F%96%8A%EF%B8%8F)
 * [Testen 🧪](https://github.com/Nazneen05x/all-human-accessible-website/wiki/Testen-%F0%9F%A7%AA)
 
-![image](https://user-images.githubusercontent.com/112861261/197632065-dc195b1a-c19c-4426-a507-47d0d68c09a1.png)
+![image](https://user-images.githubusercontent.com/112861261/200078743-c9495412-ef93-4b47-92aa-86ee4c07e599.png)
+
