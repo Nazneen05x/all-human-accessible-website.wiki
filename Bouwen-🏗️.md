@@ -10,3 +10,6 @@ In sprint twee the client case, had ik geen tijd meer om het persoonlijk dagboek
 
 Ik heb de media query een only screen and max-width: 60em geven. In de media query heb ik de elementen van het persoonlijk dagboek toegevoegd. Verder heb ik gespeeld met Margins en paddings om het resultaat te krijgen.
 
+![image](https://user-images.githubusercontent.com/112861261/200189958-271cb38d-0624-421c-bbc1-29592db5b203.png)
+
+
