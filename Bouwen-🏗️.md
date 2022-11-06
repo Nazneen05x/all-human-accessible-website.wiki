@@ -2,6 +2,13 @@
 In deze sprint heb ik niet veel gecodeerd. Ik heb alleen een media query toegevoegd, formulier labels veranderd en de website (het dagboek) toegankelijk gemaakt.
 
 
+## Nieuwe Mini 👶🏽👧🏼
+
+Ik heb de labels van de voeg nieuwe mini toe formulier veranderd. Ik heb feedback gekregen van de opdrachtgever, dat sommige ouders het niet fijn vinden om achternaam door te geven. De ouders zijn ook niet verplicht om een naam door te geven. Ik heb achternaam veranderd naar email, was een wens van de opdrachtgever. Verder had ik een label gemaakt, dat geboortedatum moest voorstellen. Het was niet duidelijk, dat het om een geboortedatum ging, ik heb nu de label aangepast en de naam geboortedatum gegeven.
+
+![image](https://user-images.githubusercontent.com/112861261/200195367-28a85c78-82ef-4493-821e-4a6da5558fcd.png)
+![image](https://user-images.githubusercontent.com/112861261/200195533-928f60b4-1576-4896-a577-8e4d8d5f39af.png)
+
 
 
 ## @media query 📱 💻 🖥️
