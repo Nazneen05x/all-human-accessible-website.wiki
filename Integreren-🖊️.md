@@ -1,5 +1,5 @@
 
-## GitHub 🖥️:
+## GitHub 🖥️
 
 De eerste stap die ik heb gedaan, is eerst de leertaak forken. Daarna via GitHub-desktop de code klonen naar mijn laptop. Ik heb alle mappen van the cliënt case gekopieerd en daarna geplaatst (geplakt) in de map van de nieuwe leertaak: all human accessible website.
 
