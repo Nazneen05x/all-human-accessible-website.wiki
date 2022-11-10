@@ -34,8 +34,11 @@ De illustratie is niet zo belangrijk, de tekst heeft meer prioriteit is meer bel
 
 ## Oplossing 💡:
 
-Het is mij niet gelukt om alle kleuren van de onderdelen te veranderen, die veranderd moest worden. Ik heb alleen de kleuren van het menu en tekst veranderd. Ik heb het menu een lichtere blauwe kleur gegeven, de iconen en tekst heb ik zwart gemaakt. Het persoonlijk platform heeft nu een frisse uitstraling.
+Het is mij niet gelukt om alle kleuren van de onderdelen te veranderen, die veranderd moest worden. Ik heb alleen de kleuren van het menu en tekst veranderd. Ik heb het menu een lichtere blauwe kleur gegeven, de iconen en tekst heb ik zwart gemaakt. Het persoonlijk platform heeft nu een frisse uitstraling. De contrastverhouding heeft nu een nette waarden **17,2:1**
 
+
+![image](https://user-images.githubusercontent.com/112861261/201216697-dabb3a6c-7ee9-4fab-9aab-e45732404f64.png)
+![image](https://user-images.githubusercontent.com/112861261/201217402-5e38e764-a8dc-4430-9399-4c139dbb0ae4.png)
 
 
 
