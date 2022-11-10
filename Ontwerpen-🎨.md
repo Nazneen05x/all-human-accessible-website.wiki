@@ -1,5 +1,20 @@
 # The A11Y PROJECT Checklist ✔️
 
+Ik heb een The A11Y PROJECT Checklist gedaan voor kleur en contrast. Ik heb niet alle punten gedaan, omdat sommige onderdelen zijn niet relevant voor het persoonlijk platform (dagboek). Ik heb Color Contrast Analyser gebruikt om de kleuren te analyseren.
+
+**Uitslag (probleem):**
+
+Twee kleuren #72AFA6 en #FFFFFF (tekst):
+
+Het persoonlijk platform (dagboek) bestaat vooral uit de kleuren #72AFA6 en #FFFFFF. Door de checklist ben ik achter gekomen dat deze twee kleuren niet zo goed samengaan. Deze twee kleuren samen zijn niet goed, voor de mensen die slechtziend en kleurenblind zijn.
+
+De contrastverhouding is aan de lagen kant (2,5:1). Het moet minstens 4,5:1 (7:1) voor standaardtest en 3:1 voor grote tekst.
+
+**Illustratie:**
+
+De illustratie boven aan, heeft nog lagere contrastverhouding 1,3:1.
+
+De illustratie is niet zo belangrijk, de tekst heeft meer prioriteit is meer belangrijker. Omdat je moet de tekst (informatie)kunnen lezen van de website.
  
 ![image](https://user-images.githubusercontent.com/112861261/201196780-70249319-827a-481c-aa3c-767ac589f450.png)
 ![image](https://user-images.githubusercontent.com/112861261/201197744-6970a47b-d292-47e9-863f-9c74869e3f17.png)
