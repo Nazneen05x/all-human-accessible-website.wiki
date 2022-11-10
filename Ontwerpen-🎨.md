@@ -32,4 +32,10 @@ De illustratie is niet zo belangrijk, de tekst heeft meer prioriteit is meer bel
 
 ![image](https://user-images.githubusercontent.com/112861261/201204219-eb14af5e-28fe-43c6-9b23-718bb03abc5a.png)
 
+## Oplossing 💡:
+
+Het is mij niet gelukt om alle kleuren van de onderdelen te veranderen, die veranderd moest worden. Ik heb alleen de kleuren van het menu en tekst veranderd. Ik heb het menu een lichtere blauwe kleur gegeven, de iconen en tekst heb ik zwart gemaakt. Het persoonlijk platform heeft nu een frisse uitstraling.
+
+
+
 
