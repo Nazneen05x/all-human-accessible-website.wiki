@@ -8,3 +8,10 @@ Het persoonlijk platform (dagboek), heeft een accessibility score van 97%. Is ee
 ![image](https://user-images.githubusercontent.com/112861261/200195934-3fd52bd2-05c1-4efd-b0ec-19bd036e4f47.png)
 
 
+## Screenreader test 🖥️🖱️: Persoonlijk platform (dagboek) 🥜 
+
+### Tab ⌨️:
+
+Je kunt goed door het menu, button knop en twee karten, tappen met je tab knop (toets). Je kunt bijna door het hele platform tappen met je tab toets. Als je de enter knop gebruikt om ergens terecht te komen, lukt dat ook. De enige probleem die ik heb, is dat je niet kan komen bij de h1 en de tekst (broodtekst), als je de tab knop gebruikt (toets). Dat is wel belangrijk voor de mensen die een screenreader gebruiken, anders kunnen ze niet de belangrijke informatie horen wat op de website (platform) staat.
+
+![image](https://user-images.githubusercontent.com/112861261/203640409-1759fdc5-e00a-4303-bcbd-f1a62116e250.png)
