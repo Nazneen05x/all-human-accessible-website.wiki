@@ -40,5 +40,8 @@ Het is mij niet gelukt om alle kleuren van de onderdelen te veranderen, die vera
 ![image](https://user-images.githubusercontent.com/112861261/201216697-dabb3a6c-7ee9-4fab-9aab-e45732404f64.png)
 ![image](https://user-images.githubusercontent.com/112861261/201217402-5e38e764-a8dc-4430-9399-4c139dbb0ae4.png)
 
+![image](https://user-images.githubusercontent.com/112861261/203634225-83f08cb2-93a5-4b11-ac65-62032e938a58.png)
+
+
 
 
